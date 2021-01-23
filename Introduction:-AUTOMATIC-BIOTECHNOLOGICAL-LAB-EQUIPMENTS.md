@@ -1,3 +1,0 @@
-![mustang](eyJidWNrZXQiOiJwdWItc3RvcmFnZSIsImtleSI6ImdvbGlhdGgvd3AtY29udGVudC91cGxvYWRzLzIwMTYvMDkvRm9yZC1TaGVsYnktZ3Q1MDAuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjo4OTUsImhlaWdodCI6NDgwLCJmaXQiOiJjb3ZlciIsImJhY2tncm91.jpeg)
-# vb
-
