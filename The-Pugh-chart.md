@@ -8,4 +8,5 @@
 |Use of standard parts| 5   |
 |cost     |  4    |
 
-# PUGH CHART
+## PUGH CHART
+|Objectives|Weightage|Design Idea1|Design Idea2|Design Idea3|Design Idea4|
