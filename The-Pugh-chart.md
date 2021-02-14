@@ -15,7 +15,7 @@
 |Ease of use|  7     | Dautam     |  +         |  +         |  -         |
 |Portability|  6     | Dautam     |  +         |  -         |  +         |
 |Use Of Standard parts|  5    | Dautam| ++     |  +         |  ++        |
-|Cost      |  4      |  ++        |  +         |  +         |
-|+Score    |         |  
-|-Score    |
-|Total     |
+|Cost      |  4      | Dautam     |  ++        |  +         |  +         |
+|+Score    |         |            |  44        |  32        |  20        |
+|-Score    |         |            |   0         |  6         | 15        |
+|Total     |         |            |  44        |  26        |  5         |
