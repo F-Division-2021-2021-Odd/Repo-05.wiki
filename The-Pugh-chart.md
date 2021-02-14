@@ -7,3 +7,5 @@
 |Portability|  6     |
 |Use of standard parts| 5   |
 |cost     |  4    |
+
+# PUGH CHART
