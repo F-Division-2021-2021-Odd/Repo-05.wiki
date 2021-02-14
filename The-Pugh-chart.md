@@ -11,7 +11,11 @@
 ## PUGH CHART
 |Objectives|Weightage|Design Idea1|Design Idea2|Design Idea3|Design Idea4|
 |----------|---------|------------|------------|------------|------------|
-|Safety    |         |            |            |            |            |
-|Ease of use|
-|Portability|
-|Use Of Standard parts|
+|Safety    |  8      |            |            |            |            |
+|Ease of use|  7     |
+|Portability|  6     |
+|Use Of Standard parts|  5    |
+|Cost      |  4     |
+|+Score    |
+|-Score    |
+|Total     |
