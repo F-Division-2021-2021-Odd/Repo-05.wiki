@@ -11,11 +11,11 @@
 ## PUGH CHART
 |Objectives|Weightage|Design Idea1|Design Idea2|Design Idea3|Design Idea4|
 |----------|---------|------------|------------|------------|------------|
-|Safety    |  8      | Dautam     |            |            |            |
-|Ease of use|  7     | Dautam     |
-|Portability|  6     | Dautam     |
-|Use Of Standard parts|  5    | Dautam| 
-|Cost      |  4     | Dautam  |
+|Safety    |  8      | Dautam     |  ++        |  ++        |  -         |
+|Ease of use|  7     | Dautam     |  +         |  +         |  -         |
+|Portability|  6     | Dautam     |  +         |  -         |  +         |
+|Use Of Standard parts|  5    | Dautam| ++     |  +         |  ++        |
+|Cost      |  4     | Dautam      |  ++        |  +         |  +         |
 |+Score    |
 |-Score    |
 |Total     |
